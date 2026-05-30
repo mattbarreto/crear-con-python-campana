@@ -28,10 +28,6 @@ El taller está dividido en módulos progresivos e independientes. Cada cuaderno
 | **04** | **✦ Extractor de Datos de CVs** | Introducción a los Modelos de Lenguaje (NLP) y extracción de información con Hugging Face. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mattbarreto/crear-con-python-campana/blob/main/04_app_extractor_cv.ipynb) |
 | **05** | **✦ Próximos Pasos** | Guía de cierre, instalación de VS Code local, conceptos de git y despliegue gratuito. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mattbarreto/crear-con-python-campana/blob/main/05_proximo_paso.ipynb) |
 | **Bonus** | **✦ Transcripción con Whisper** | Autogestionado: desgrabación de audios usando redes neuronales profundas (Requiere GPU). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mattbarreto/crear-con-python-campana/blob/main/bonus/app_desgrabacion_whisper.ipynb) |
-
-> [!NOTE]
-> **Vinculación con Google Colab activa:** Los botones de lanzamiento rápido de la tabla superior están configurados con tu repositorio de GitHub para que los estudiantes abran cada cuaderno directamente en Colab.
-
 ---
 
 ## ⬢ Cómo Utilizar Estos Materiales
@@ -77,11 +73,4 @@ pip install -r requirements.txt
 #### 4. Ejecutar el Servidor de Notebooks
 Abrí la carpeta del proyecto en **Visual Studio Code** e instalá la extensión oficial de **Jupyter**. Luego, abrí cualquiera de los archivos `.ipynb` y seleccioná el kernel `.venv` creado en los pasos anteriores para ejecutar las celdas.
 
----
 
-## ✧ Filosofía y Estilo Didáctico
-Todos los materiales en este repositorio fueron construidos siguiendo la **Guía Maestra de Estilo para Educación No Formal**, garantizando:
-* **Código explicable:** Sin construcciones ultra-complejas de una sola línea (*elipsis cognitiva*).
-* **Grounding conceptual:** Cada concepto técnico abstracto es precedido por una analogía de la vida cotidiana.
-* ** prints pedagógicos:** Mensajes claros de confirmación en la consola para saber exactamente qué está sucediendo tras bambalinas.
-* **Consignas ✎ Para pensar:** Preguntas estratégicas al final de cada bloque para fomentar la reflexión y evitar la ejecución ciega de celdas.
