@@ -4,6 +4,8 @@ Bienvenidos y bienvenidas al repositorio oficial del taller **"Crear con Python:
 
 Este espacio está diseñado para aprender a programar en Python desde cero absoluto, no mediante teorías abstractas, sino construyendo aplicaciones web interactivas y herramientas con Inteligencia Artificial utilizando **Gradio**.
 
+![Mapa del Taller](crear_con_python.svg)
+
 ---
 
 ## ✦ Información del Autor y de la Sesión
